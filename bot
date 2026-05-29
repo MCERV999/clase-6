@@ -1,0 +1,66 @@
+import discord
+from discord.ext import commands
+
+permisos=discord.Intents.default()
+permisos.message_content=True
+
+bot=commands.Bot(command_prefix="!", intents=permisos)
+
+@bot.command()
+async def frutas(ctx):
+    await ctx.send("los residuos de las frutas van en residuos organicos")
+
+@bot.command()
+async def plastico(ctx):
+    await ctx.send("el plastico se recicla ya que demora mucho en descomponerse y contamina suele ir con las latas")
+
+@bot.command()
+async def papel(ctx):
+    await ctx.send("el papel va en botes para el papel ya que despues es reutilizado para fabricar papel nuevo")
+
+@bot.command()
+async def carton(ctx):
+    await ctx.send("el carton delgado como de cajas de pastel suele ir con el papel y los otros cartones se reciclan")
+
+@bot.command()
+async def colores(ctx):
+    await ctx.send("los colores son utilisados para clsaificar los residuos por ejemplo: Rojo:riesgo biologico, Naranje:organicos, Amarillo:plasicos y latas, Verde:vidrio, Azul:papel y carton, Violeta:baterias y aerosoles, Gris:todos los desechos pero principalmente biodegradable")
+
+@bot.command()
+async def reciclar(ctx):
+    await ctx.send("reciclar es necesario ya que asi mentienes el orden natural de la vida")
+
+@bot.command()
+async def necesidad(ctx):
+    await ctx.send("reciclar es necesario para que puedas seguir existiendo ENTENDIDO")
+
+@bot.command()
+async def clasificar(ctx):
+    await ctx.send("clasificar los residuos es necesario para evitar contaminar y no destruir lo esencial para la vida")
+
+@bot.command()
+async def contaminar(ctx):
+    await ctx.send("NOOOOOOO CONTAMINAR ES TERRIBLE SI LO HACES DESTRUYES EL MUNDO Y LO DESTRUYES TODO, NO CONTAMINES LO ENTIENDES =) PERO ENCESIO NO CONTAMINES, entendido")
+
+@bot.command()
+async def importancia(ctx):
+    await ctx.send("saber como reciclar es util ya que si todos reciclamos se mejora la calidad de vida")
+
+@bot.command()
+async def MIXresiduos(ctx):
+    await ctx.send("NOOOOOO SI MESCLAS LOS RESIDUOS ES MAS FACIL QUE LA CONTAMINACION SE EXTIENDA Y ES MAS DIFICIL RECICLAR Y AYUDAR AL MUNDO NO MESCLES LOS RESIDUOS LO ENTIENDES")
+
+@bot.command()
+async def consejo(ctx):
+    await ctx.send("separa tus reciduos poniendo los que se reciclan en una bolsa aparte y los que no se reciclan en otra bolsa")
+
+@bot.command()
+async def agua(ctx):
+    await ctx.send("el ague es necesaria para la vida ya que sin agua no hay vida si contaminas el agu no solo arruinas un recurso esencial si no que tambien lastimas a muchas criaturas increibles del mar")
+
+@bot.command()
+async def O2(ctx):
+    await ctx.send("si contaminas el oxigeno es de las primeras cosas en contamirase convirtiendose en CO2 dioxido de carbono")
+
+bot.run(
+
